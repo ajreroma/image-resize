@@ -1,0 +1,6 @@
+{
+  "name": "1920x1080 Image Formatter",
+  "description": "Resize, crop, or fit images onto a 1920x1080 blank page. Small images fit with blurred background padding; larger images auto-crop to aspects. Download individual or merged packages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
